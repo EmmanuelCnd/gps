@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_sms" android:icon="@drawable/ic_sms" android:title="SMS"/>
+    <item android:id="@+id/action_save" android:icon="@drawable/ic_save" android:title="Zapisz"/>
+    <item android:id="@+id/action_share" android:icon="@drawable/ic_share" android:title="Udostępnij"/>
+    <item android:id="@+id/action_weather" android:icon="@drawable/ic_weather" android:title="Pogoda"/>
+</menu>
